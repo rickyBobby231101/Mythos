@@ -1,0 +1,38 @@
+{
+  "ALL_IN_ONE.md": {
+    "bytes": 29466,
+    "sha256": "39d8873ab5f1794622a1b7493d74047e3a19df733c747bdbae79035471233674"
+  },
+  "CONTINUITY_AND_DND_NOTES.md": {
+    "bytes": 4326,
+    "sha256": "494da0438fcc68694132c6ba4c5058e026e564df598ca5731d650c20b07d36bf"
+  },
+  "README_START_HERE.md": {
+    "bytes": 2141,
+    "sha256": "b23ee1d87b6c1b9257a906becf9aa466fac308c9c13ac88286c1326cc9b4531a"
+  },
+  "RECONSTRUCTION_GAMEPLAN.md": {
+    "bytes": 3247,
+    "sha256": "34233c8d4a7223129eaca54a2f484edc643a5f6728af811d811dc300ffaee9ec"
+  },
+  "USER_DIRECTION.md": {
+    "bytes": 1691,
+    "sha256": "537e1f3ede0a789bc887a36419e56dff8de8c9a01a01934d26d2bbd2fafe72f9"
+  },
+  "sources/00_Eyemoeba_Erelith.md": {
+    "bytes": 6292,
+    "sha256": "cade2b0f35d83523242af79e1f2356faa827a84c57f4ec6a70900ddbbdaac8ff"
+  },
+  "sources/01_Prologue_and_Chapter_One.md": {
+    "bytes": 4617,
+    "sha256": "570ceed293707c55059bea74912a0877cf8fb30ee7dff8c0ae880d9c73f2dbc3"
+  },
+  "sources/02_Fractured_Frequencies.md": {
+    "bytes": 4040,
+    "sha256": "8cd323d1e462e004c357b87bc7b5c346434036936164683f943a43f76d1f030f"
+  },
+  "sources/03_The_Veil_Between_Worlds.md": {
+    "bytes": 2697,
+    "sha256": "aea5aeb891e4eaa7fb84a1ecd053aa2e5afef3d20d29a8d8b6782f6f73048a3f"
+  }
+}
