@@ -1,23 +1,39 @@
 {
   "ALL_IN_ONE.md": {
-    "bytes": 29466,
-    "sha256": "39d8873ab5f1794622a1b7493d74047e3a19df733c747bdbae79035471233674"
+    "bytes": 47925,
+    "sha256": "8dace61c89f14652bcb17cb3a80085588ad0d5a7a0a8ccf881ff9cb73d1c1d38"
   },
   "CONTINUITY_AND_DND_NOTES.md": {
     "bytes": 4326,
     "sha256": "494da0438fcc68694132c6ba4c5058e026e564df598ca5731d650c20b07d36bf"
   },
+  "GEMINI_RECOVERY_BRIEF.md": {
+    "bytes": 3089,
+    "sha256": "15ac60103d20dcbfba3c4ecf4f75807f13fea7855a5618a3712e267a803a7e89"
+  },
+  "PROJECT_MEMORY_LEADS.md": {
+    "bytes": 7308,
+    "sha256": "9a262a548c1bce8ac037f0109cd645fdcaab5a2c6191dcd4368da2f003c842c5"
+  },
   "README_START_HERE.md": {
-    "bytes": 2141,
-    "sha256": "b23ee1d87b6c1b9257a906becf9aa466fac308c9c13ac88286c1326cc9b4531a"
+    "bytes": 2480,
+    "sha256": "58747c6d8233bb94cc918314f54ab812c5d34ecdd229dbb111c9d7db0aa3d090"
   },
   "RECONSTRUCTION_GAMEPLAN.md": {
     "bytes": 3247,
     "sha256": "34233c8d4a7223129eaca54a2f484edc643a5f6728af811d811dc300ffaee9ec"
   },
+  "RECOVERED_PRIOR_CONTEXT.md": {
+    "bytes": 4629,
+    "sha256": "14aaef2af965e6fdd3800e818722ccc2faa478cb44b3c7d4ecdf706eaff9c2d8"
+  },
+  "RECOVERY_LOG.md": {
+    "bytes": 2751,
+    "sha256": "4546ebe685f8003c44540444db1a0b3fe478c5ae3a48b73746507401445ea1b8"
+  },
   "USER_DIRECTION.md": {
-    "bytes": 1691,
-    "sha256": "537e1f3ede0a789bc887a36419e56dff8de8c9a01a01934d26d2bbd2fafe72f9"
+    "bytes": 1850,
+    "sha256": "ce82971eb16b8149c94d02074b78a780505669eb2b97ea5c11077cf85b735c87"
   },
   "sources/00_Eyemoeba_Erelith.md": {
     "bytes": 6292,

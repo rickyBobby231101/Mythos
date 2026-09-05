@@ -30,3 +30,10 @@ This is an unaccessed laptop path, not an attached archive.
 
 ## Deliverable request
 > Give everything i shared as a compressed file for claude
+
+## Expanded recovery request
+> Well that helped something anyway
+
+> Include everything you can find
+
+> Gemini may be able to find more in messages and others

@@ -1,6 +1,6 @@
 # Mythos reconstruction handoff for Claude and Gemini
 
-Prepared for Daniel from the text he supplied in this conversation, 2026-09-05.
+Expanded edition, 2026-09-05. Prepared for Daniel from his supplied text plus available relevant prior-conversation context.
 
 ## Purpose
 Reconstruct the Mythos/Codex in light of newer Nova/AEON Cathedral work, and integrate the Mythos into the D&D aspect. This is a source pack, not a finished reconstruction or a verified snapshot of Nova's code.
@@ -14,6 +14,8 @@ Reconstruct the Mythos/Codex in light of newer Nova/AEON Cathedral work, and int
 6. RECONSTRUCTION_GAMEPLAN.md — assistant-prepared handoff.
 7. CONTINUITY_AND_DND_NOTES.md — assistant analysis and proposed adaptations, not recovered canon.
 
+Also read RECOVERED_PRIOR_CONTEXT.md for retrieved summaries/excerpts, PROJECT_MEMORY_LEADS.md for broader historical context, GEMINI_RECOVERY_BRIEF.md for the next search handoff, and RECOVERY_LOG.md for search coverage and gaps.
+
 ALL_IN_ONE.md combines these materials for an interface that cannot open ZIP archives: unzip this pack and upload that Markdown file.
 
 ## Source handling
@@ -21,6 +23,6 @@ Source wording, names, dialogue, and the visible garbled punctuation in the earl
 
 Daniel referenced ~/Mythos/AEON_Cathedral_Share_Pack.zip. Only that path was supplied. Its archive contents were not available and are NOT included here. This new pack does not replace or reproduce that unseen archive. No current codebase, later chapters, artwork, or complete 13-chapter Codex was uploaded in this exchange.
 
-Scope: all Mythos source text supplied in this exchange, Daniel's project directions, the reconstruction plan, and a brief record of the terminal discussion. Unrelated personal memories and system-generated context are excluded.
+Scope: all Mythos source text supplied in this exchange, Daniel's project directions, the reconstruction plan, and a brief record of the terminal discussion. Relevant prior project summaries are now included in separate, explicitly labeled files. Unrelated personal information is excluded.
 
 Claude: start by inventorying these sources alongside the newer project materials you can actually access. Report gaps and conflicts before rewriting. Daniel has final authority over canon.
